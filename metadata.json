@@ -1,0 +1,6 @@
+{
+  "name": "ZakatPro by Sahabat Kafa",
+  "description": "Aplikasi Kalkulator Zakat Modern, Panduan Fiqih, Hitung Haul Hijriah, Laporan & Konsultasi Zakat Interaktif",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
